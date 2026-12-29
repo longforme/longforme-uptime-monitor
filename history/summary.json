@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/longforme.com.ico",
     "slug": "long-forme",
     "status": "up",
-    "uptime": "68.20%",
+    "uptime": "68.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 1152,
-    "timeDay": 830,
-    "timeWeek": 2014,
-    "timeMonth": 2346,
-    "timeYear": 1353,
+    "time": 1162,
+    "timeDay": 5584,
+    "timeWeek": 2653,
+    "timeMonth": 2432,
+    "timeYear": 1367,
     "dailyMinutesDown": {
-      "2026-12-28": 232,
+      "2026-12-29": 315,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -379,8 +380,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   },
   {
@@ -394,11 +394,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 640,
-    "timeDay": 339,
-    "timeWeek": 405,
-    "timeMonth": 590,
-    "timeYear": 613,
+    "time": 638,
+    "timeDay": 153,
+    "timeWeek": 363,
+    "timeMonth": 555,
+    "timeYear": 612,
     "dailyMinutesDown": {}
   },
   {
@@ -413,10 +413,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 373,
-    "timeDay": 407,
-    "timeWeek": 322,
+    "timeDay": 260,
+    "timeWeek": 342,
     "timeMonth": 388,
-    "timeYear": 380,
+    "timeYear": 379,
     "dailyMinutesDown": {}
   },
   {
@@ -431,9 +431,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 646,
-    "timeDay": 343,
-    "timeWeek": 542,
-    "timeMonth": 655,
+    "timeDay": 574,
+    "timeWeek": 568,
+    "timeMonth": 652,
     "timeYear": 656,
     "dailyMinutesDown": {
       "2026-04-26": 36,
@@ -452,10 +452,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 370,
-    "timeDay": 289,
-    "timeWeek": 323,
-    "timeMonth": 358,
-    "timeYear": 379,
+    "timeDay": 353,
+    "timeWeek": 340,
+    "timeMonth": 359,
+    "timeYear": 378,
     "dailyMinutesDown": {}
   },
   {
@@ -470,9 +470,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 309,
-    "timeDay": 240,
-    "timeWeek": 289,
-    "timeMonth": 312,
+    "timeDay": 210,
+    "timeWeek": 299,
+    "timeMonth": 310,
     "timeYear": 312,
     "dailyMinutesDown": {}
   },
@@ -487,11 +487,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 552,
-    "timeDay": 313,
-    "timeWeek": 419,
-    "timeMonth": 448,
-    "timeYear": 460,
+    "time": 551,
+    "timeDay": 403,
+    "timeWeek": 437,
+    "timeMonth": 441,
+    "timeYear": 458,
     "dailyMinutesDown": {}
   },
   {
@@ -505,11 +505,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 382,
-    "timeDay": 379,
-    "timeWeek": 312,
-    "timeMonth": 305,
-    "timeYear": 378,
+    "time": 381,
+    "timeDay": 248,
+    "timeWeek": 295,
+    "timeMonth": 302,
+    "timeYear": 377,
     "dailyMinutesDown": {}
   },
   {
@@ -518,18 +518,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/champ.jau.co.jp.ico",
     "slug": "champ",
     "status": "down",
-    "uptime": "40.20%",
+    "uptime": "40.18%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 285,
-    "timeDay": 177,
-    "timeWeek": 216,
+    "time": 284,
+    "timeDay": 156,
+    "timeWeek": 210,
     "timeMonth": 206,
     "timeYear": 242,
     "dailyMinutesDown": {
-      "2026-12-28": 232,
+      "2026-12-29": 316,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -892,8 +893,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   },
   {
@@ -908,10 +908,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 315,
-    "timeDay": 205,
-    "timeWeek": 330,
-    "timeMonth": 311,
-    "timeYear": 315,
+    "timeDay": 234,
+    "timeWeek": 332,
+    "timeMonth": 308,
+    "timeYear": 314,
     "dailyMinutesDown": {}
   },
   {
@@ -925,11 +925,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 307,
-    "timeDay": 319,
-    "timeWeek": 590,
-    "timeMonth": 626,
-    "timeYear": 339,
+    "time": 308,
+    "timeDay": 576,
+    "timeWeek": 572,
+    "timeMonth": 614,
+    "timeYear": 340,
     "dailyMinutesDown": {}
   },
   {
@@ -938,7 +938,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/hhhwww.jp.ico",
     "slug": "hhhwww",
     "status": "down",
-    "uptime": "30.01%",
+    "uptime": "29.99%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -949,7 +949,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 232,
+      "2026-12-29": 316,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -1312,8 +1313,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   },
   {
@@ -1327,11 +1327,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2991,
-    "timeDay": 6689,
-    "timeWeek": 5910,
-    "timeMonth": 5697,
-    "timeYear": 3570,
+    "time": 3002,
+    "timeDay": 6756,
+    "timeWeek": 5971,
+    "timeMonth": 5736,
+    "timeYear": 3585,
     "dailyMinutesDown": {}
   }
 ]
